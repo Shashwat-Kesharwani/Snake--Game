@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="img">
+    <img src="images__1_-removebg-preview.png" class="game-image" alt="">
+    <!-- <p id="game-name">Snake Game</p> -->
+  </div>
+  <div class="level">
+    <label for="Level-select">Level</label>
+
+    <select name="level" id="level-select">
+      <option value="#"></option>
+      <option value="easy">Easy</option>
+      <option value="med">Medium</option>
+      <option value="hard">Hard</option>
+      <option value="veryhard">Very Hard</option>
+    </select>
+  </div>
+  <p id="score"></p>
+  <div id="game-board" class="tree-border">
+    <button class="start-game-btn" id="start-game-btn">Start</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

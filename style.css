@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url("a4229a483cf76e0b5458450c2e591ff3.jpg");
+  color: turquoise;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+}
+
+#game-name {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 2rem;
+  font-family: monospace;
+}
+
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+#score {
+  text-align: center;
+  color: brown;
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 24px;
+}
+
+#game-board {
+
+  background-image: url("bg.jpg");
+  border: 15px solid rgb(97, 65, 16);
+  border-radius: 1rem;
+  height: 400px;
+  width: 400px;
+  margin: 0 auto;
+  position: relative;
+  margin-top: 18px;
+  overflow: hidden;
+}
+
+#start-game-btn {
+  margin: 185px 170px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: brown;
+  color: whitesmoke;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+#start-game-btn:hover {
+  background-color: rgb(78, 17, 17);
+  cursor: pointer;
+}
+
+
+
+.hide {
+  display: none;
+}
+
+.snake {
+  background-color: green;
+  border-radius: 25%;
+  height: 20px;
+  width: 20px;
+  position: absolute;
+}
+
+.food {
+  background-color: red;
+  border-radius: 50%;
+  height: 20px;
+  width: 20px;
+  position: absolute;
+}
+
+.err {
+  display: flex;
+  margin: 0 auto;
+  background-color: rgb(10, 134, 93);
+  border-radius: 16px;
+  padding: 1rem;
+  flex-direction: column;
+  margin-top: 140px;
+  width: fit-content;
+}
+
+.err p {
+  font-size: 24px;
+  color: brown;
+}
+
+.err button {
+  width: fit-content;
+  align-self: center;
+  margin-top: 16px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: brown;
+  color: whitesmoke;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+
+.err button:hover {
+  background-color: rgb(78, 17, 17);
+  cursor: pointer;
+}
+
+.level {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.level label {
+  color: rgb(235, 232, 232);
+  margin-right: 12px;
+  font-size: 2rem;
+}
+
+select {
+  margin: 0;
+  border: none;
+  background: none;
+  color: rgb(197, 64, 64);
+}
